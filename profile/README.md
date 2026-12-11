@@ -2,6 +2,7 @@
 
 * Interacting binary stars
   * [spharg](https://github.com/astrogas/spharg): SPH code to generate Roche lobe overflow initial conditions
+  * [ce1d](https://github.com/astrogas/ce1d): MESA modifications to run 1D common envelope simulations
 * Black hole accretion and feedback
   * [accdisk](https://github.com/astrogas/accdisk): 1D accretion disk subgrid model
 * Simulation code and analysis tools
